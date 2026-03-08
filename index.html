@@ -1,0 +1,1212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Easter Sunday at River Valley Christian Fellowship — April 5, 2026. Three services: 8:15 AM, 9:45 AM, 11:11 AM. Free family photos, kids ministry, coffee & donuts. Bastrop, TX.">
+  <title>Easter at River Valley — April 5, 2026 | Bastrop, TX</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body { font-family: 'Inter', system-ui, sans-serif; background: #ffffff; color: #231F20; -webkit-font-smoothing: antialiased; }
+    img { display: block; max-width: 100%; }
+    a { text-decoration: none; }
+
+    /* ─── TOKENS ─── */
+    :root {
+      --orange: #FC8700;
+      --orange-dark: #e07800;
+      --dark: #231F20;
+      --cream: #FFF8F0;
+      --grey: #4a4446;
+      --light-grey: #8a8286;
+      --footer-bg: #181415;
+    }
+
+    /* ─── REUSABLE ─── */
+    .section-label {
+      display: block;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--orange);
+      margin-bottom: 12px;
+    }
+    .btn-primary {
+      display: inline-block;
+      background: var(--orange);
+      color: #fff;
+      font-family: 'Inter', system-ui, sans-serif;
+      font-weight: 700;
+      font-size: 16px;
+      padding: 16px 36px;
+      border-radius: 50px;
+      border: none;
+      cursor: pointer;
+      box-shadow: 0 4px 24px rgba(252,135,0,0.35);
+      transition: background 0.2s, transform 0.15s;
+      text-align: center;
+    }
+    .btn-primary:hover { background: var(--orange-dark); transform: translateY(-2px); }
+    .btn-outline-white {
+      display: inline-block;
+      background: transparent;
+      color: #fff;
+      font-family: 'Inter', system-ui, sans-serif;
+      font-weight: 600;
+      font-size: 15px;
+      padding: 15px 32px;
+      border-radius: 50px;
+      border: 1.5px solid rgba(255,248,240,0.35);
+      cursor: pointer;
+      transition: border-color 0.2s, background 0.2s;
+      text-align: center;
+    }
+    .btn-outline-white:hover { border-color: rgba(255,248,240,0.7); background: rgba(255,248,240,0.08); }
+    .btn-outline-dark {
+      display: inline-block;
+      background: transparent;
+      color: var(--dark);
+      font-family: 'Inter', system-ui, sans-serif;
+      font-weight: 600;
+      font-size: 15px;
+      padding: 15px 32px;
+      border-radius: 50px;
+      border: 1.5px solid rgba(35,31,32,0.25);
+      cursor: pointer;
+      transition: border-color 0.2s, background 0.2s;
+    }
+    .btn-outline-dark:hover { border-color: var(--dark); background: rgba(35,31,32,0.04); }
+
+    /* ─── 1. ANNOUNCEMENT BAR ─── */
+    #announce-bar {
+      background: var(--dark);
+      color: var(--cream);
+      text-align: center;
+      padding: 10px 20px;
+      font-size: 13px;
+      font-weight: 500;
+      letter-spacing: 0.05em;
+    }
+    #announce-bar span { color: var(--orange); font-weight: 700; }
+
+    /* ─── 2. NAV ─── */
+    #nav {
+      background: #fff;
+      border-bottom: 1px solid rgba(35,31,32,0.07);
+      padding: 16px 20px;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      box-shadow: 0 2px 12px rgba(35,31,32,0.06);
+    }
+    .nav-inner {
+      max-width: 1100px;
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+    .nav-logo { line-height: 1.1; }
+    .nav-logo-name {
+      font-size: 20px;
+      font-weight: 800;
+      color: var(--dark);
+      display: block;
+    }
+    .nav-logo-sub {
+      font-size: 11px;
+      font-weight: 500;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--light-grey);
+      margin-top: 2px;
+      display: block;
+    }
+    .nav-cta {
+      background: var(--orange);
+      color: #fff;
+      font-weight: 700;
+      font-size: 14px;
+      padding: 10px 24px;
+      border-radius: 50px;
+      white-space: nowrap;
+      transition: background 0.2s, transform 0.15s;
+    }
+    .nav-cta:hover { background: var(--orange-dark); transform: translateY(-1px); }
+
+    /* ─── 3. BANNER ─── */
+    #banner { line-height: 0; background: var(--dark); }
+    #banner img { width: 100%; height: auto; object-fit: cover; max-height: 280px; }
+
+    /* ─── 4. HERO ─── */
+    #hero {
+      position: relative;
+      background: var(--dark);
+      min-height: 620px;
+      display: flex;
+      align-items: center;
+      overflow: hidden;
+    }
+    .hero-bg {
+      position: absolute;
+      inset: 0;
+    }
+    .hero-bg img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+    .hero-bg::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(135deg, rgba(35,31,32,0.88) 0%, rgba(35,31,32,0.65) 55%, rgba(252,135,0,0.35) 100%);
+    }
+    .hero-content {
+      position: relative;
+      z-index: 2;
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 90px 24px;
+      text-align: center;
+      width: 100%;
+    }
+    .hero-eyebrow {
+      display: inline-block;
+      background: var(--orange);
+      color: #fff;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      padding: 7px 20px;
+      border-radius: 50px;
+      margin-bottom: 28px;
+    }
+    .hero-content h1 {
+      font-size: clamp(52px, 9vw, 96px);
+      font-weight: 900;
+      color: #fff;
+      line-height: 1.0;
+      letter-spacing: -0.02em;
+      margin-bottom: 20px;
+    }
+    .hero-sub {
+      font-size: clamp(17px, 2.5vw, 21px);
+      color: rgba(255,248,240,0.88);
+      max-width: 560px;
+      margin: 0 auto 14px;
+      font-weight: 300;
+      line-height: 1.55;
+    }
+    .hero-body {
+      font-size: 15px;
+      color: rgba(255,248,240,0.65);
+      max-width: 460px;
+      margin: 0 auto 36px;
+      line-height: 1.7;
+    }
+    .hero-perks {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 8px 16px;
+      margin-bottom: 36px;
+    }
+    .hero-perk {
+      display: flex;
+      align-items: center;
+      gap: 7px;
+      font-size: 13px;
+      font-weight: 500;
+      color: rgba(255,248,240,0.85);
+      background: rgba(255,248,240,0.08);
+      border: 1px solid rgba(255,248,240,0.14);
+      padding: 6px 14px;
+      border-radius: 50px;
+    }
+    .hero-btns {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      justify-content: center;
+      margin-bottom: 44px;
+    }
+    .hero-times {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      justify-content: center;
+      margin-bottom: 10px;
+    }
+    .time-badge {
+      background: rgba(255,248,240,0.10);
+      border: 1.5px solid rgba(255,248,240,0.22);
+      color: #fff;
+      font-size: 16px;
+      font-weight: 700;
+      padding: 10px 24px;
+      border-radius: 50px;
+    }
+    .hero-times-note {
+      font-size: 12px;
+      color: rgba(255,248,240,0.45);
+      letter-spacing: 0.04em;
+    }
+
+    /* ─── 5. WHAT TO EXPECT ─── */
+    #expect {
+      padding: 88px 24px;
+      background: #fff;
+    }
+    .expect-header {
+      text-align: center;
+      max-width: 640px;
+      margin: 0 auto 56px;
+    }
+    .expect-header h2 {
+      font-size: clamp(28px, 5vw, 46px);
+      font-weight: 800;
+      line-height: 1.15;
+      margin-bottom: 14px;
+      color: var(--dark);
+      letter-spacing: -0.02em;
+    }
+    .expect-header p { font-size: 17px; color: var(--grey); font-weight: 300; line-height: 1.65; }
+    .expect-cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 24px;
+      max-width: 1100px;
+      margin: 0 auto;
+    }
+    .expect-card {
+      border-radius: 16px;
+      overflow: hidden;
+      border: 1px solid rgba(35,31,32,0.07);
+      background: var(--cream);
+      transition: transform 0.2s, box-shadow 0.2s;
+    }
+    .expect-card:hover { transform: translateY(-5px); box-shadow: 0 16px 56px rgba(35,31,32,0.14); }
+    .card-img { aspect-ratio: 16/9; overflow: hidden; background: #f0e6d8; }
+    .card-img img { width: 100%; height: 100%; object-fit: cover; transition: transform 0.4s; }
+    .expect-card:hover .card-img img { transform: scale(1.04); }
+    .card-body { padding: 26px; }
+    .card-pill {
+      display: inline-block;
+      background: rgba(252,135,0,0.1);
+      color: #c96e00;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      padding: 4px 10px;
+      border-radius: 4px;
+      margin-bottom: 12px;
+    }
+    .card-body h3 { font-size: 22px; font-weight: 800; margin-bottom: 10px; color: var(--dark); letter-spacing: -0.01em; }
+    .card-body p { font-size: 15px; color: var(--grey); line-height: 1.7; font-weight: 300; }
+
+    /* ─── 6. DETAILS ─── */
+    #details {
+      padding: 88px 24px;
+      background: var(--cream);
+    }
+    .details-inner {
+      max-width: 1100px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 64px;
+      align-items: start;
+    }
+    .details-left h2 {
+      font-size: clamp(26px, 4vw, 40px);
+      font-weight: 800;
+      line-height: 1.2;
+      margin-bottom: 28px;
+      color: var(--dark);
+      letter-spacing: -0.02em;
+    }
+    .detail-row {
+      display: flex;
+      gap: 16px;
+      padding: 14px 0;
+      border-bottom: 1px solid rgba(35,31,32,0.07);
+      font-size: 15px;
+    }
+    .detail-row:last-of-type { border-bottom: none; }
+    .detail-label { font-weight: 700; color: var(--dark); min-width: 140px; flex-shrink: 0; }
+    .detail-value { color: var(--grey); line-height: 1.55; }
+    .directions-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      color: var(--orange);
+      font-weight: 700;
+      font-size: 14px;
+      margin-top: 22px;
+      transition: gap 0.2s;
+    }
+    .directions-link:hover { gap: 10px; }
+    .morning-header {
+      font-size: clamp(18px, 2.5vw, 24px);
+      font-weight: 800;
+      color: var(--dark);
+      margin-bottom: 20px;
+      letter-spacing: -0.01em;
+    }
+    .morning-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 16px;
+    }
+    .morning-card {
+      background: #fff;
+      border-radius: 10px;
+      overflow: hidden;
+      border: 1px solid rgba(35,31,32,0.07);
+    }
+    .morning-card-img { aspect-ratio: 4/3; overflow: hidden; background: #f0e6d8; }
+    .morning-card-img img { width: 100%; height: 100%; object-fit: cover; }
+    .morning-card-body { padding: 14px; }
+    .morning-card-body h4 { font-size: 14px; font-weight: 700; margin-bottom: 4px; color: var(--dark); }
+    .morning-card-body p { font-size: 12px; color: var(--light-grey); line-height: 1.5; }
+
+    /* ─── 7. REGISTRATION ─── */
+    #register {
+      padding: 88px 24px;
+      background: var(--orange);
+      position: relative;
+      overflow: hidden;
+    }
+    #register::before {
+      content: '';
+      position: absolute;
+      top: -80px; right: -80px;
+      width: 360px; height: 360px;
+      background: rgba(255,255,255,0.07);
+      border-radius: 50%;
+      pointer-events: none;
+    }
+    #register::after {
+      content: '';
+      position: absolute;
+      bottom: -100px; left: -60px;
+      width: 280px; height: 280px;
+      background: rgba(35,31,32,0.07);
+      border-radius: 50%;
+      pointer-events: none;
+    }
+    .register-inner {
+      max-width: 720px;
+      margin: 0 auto;
+      text-align: center;
+      position: relative;
+      z-index: 2;
+    }
+    .register-inner h2 {
+      font-size: clamp(36px, 6vw, 60px);
+      font-weight: 900;
+      color: #fff;
+      margin-bottom: 12px;
+      letter-spacing: -0.02em;
+      line-height: 1.05;
+    }
+    .register-inner > p {
+      font-size: 18px;
+      color: rgba(255,255,255,0.88);
+      margin-bottom: 36px;
+      font-weight: 300;
+    }
+    .form-card {
+      background: #fff;
+      border-radius: 20px;
+      padding: 40px 36px;
+      box-shadow: 0 16px 56px rgba(35,31,32,0.2);
+      text-align: left;
+    }
+    .form-card h3 {
+      font-size: 22px;
+      font-weight: 800;
+      color: var(--dark);
+      margin-bottom: 6px;
+    }
+    .form-card > p {
+      font-size: 14px;
+      color: var(--light-grey);
+      margin-bottom: 28px;
+    }
+    .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-bottom: 16px; }
+    .form-group { display: flex; flex-direction: column; gap: 6px; margin-bottom: 16px; }
+    .form-group label { font-size: 13px; font-weight: 600; color: var(--dark); }
+    .form-group input, .form-group select {
+      padding: 12px 16px;
+      border: 1.5px solid rgba(35,31,32,0.15);
+      border-radius: 8px;
+      font-family: 'Inter', system-ui, sans-serif;
+      font-size: 15px;
+      color: var(--dark);
+      background: #fff;
+      transition: border-color 0.2s;
+      outline: none;
+    }
+    .form-group input:focus, .form-group select:focus { border-color: var(--orange); }
+    .form-submit {
+      width: 100%;
+      background: var(--orange);
+      color: #fff;
+      font-family: 'Inter', system-ui, sans-serif;
+      font-weight: 700;
+      font-size: 17px;
+      padding: 18px;
+      border-radius: 50px;
+      border: none;
+      cursor: pointer;
+      box-shadow: 0 4px 20px rgba(252,135,0,0.3);
+      transition: background 0.2s, transform 0.15s;
+      margin-top: 8px;
+    }
+    .form-submit:hover { background: var(--orange-dark); transform: translateY(-2px); }
+    .form-note {
+      text-align: center;
+      font-size: 12px;
+      color: rgba(255,255,255,0.7);
+      margin-top: 16px;
+    }
+
+    /* ─── 8. MESSAGE SECTION ─── */
+    #message {
+      padding: 88px 24px;
+      background: var(--dark);
+    }
+    .message-inner {
+      max-width: 1100px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 64px;
+      align-items: center;
+    }
+    .message-video {
+      border-radius: 16px;
+      overflow: hidden;
+      background: #3a3438;
+      aspect-ratio: 16/9;
+      position: relative;
+    }
+    .message-video img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+    .video-play-btn {
+      position: absolute;
+      inset: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: rgba(35,31,32,0.4);
+      transition: background 0.2s;
+      cursor: pointer;
+    }
+    .video-play-btn:hover { background: rgba(35,31,32,0.55); }
+    .play-icon {
+      width: 72px;
+      height: 72px;
+      background: var(--orange);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 8px 32px rgba(252,135,0,0.5);
+      transition: transform 0.2s;
+    }
+    .video-play-btn:hover .play-icon { transform: scale(1.08); }
+    .play-icon svg { width: 28px; height: 28px; fill: #fff; margin-left: 4px; }
+    .message-copy h2 {
+      font-size: clamp(26px, 4vw, 40px);
+      font-weight: 800;
+      color: #fff;
+      margin-bottom: 16px;
+      line-height: 1.2;
+      letter-spacing: -0.02em;
+    }
+    .message-copy p {
+      font-size: 16px;
+      color: rgba(255,248,240,0.72);
+      line-height: 1.75;
+      margin-bottom: 24px;
+      font-weight: 300;
+    }
+    .message-quote {
+      border-left: 3px solid var(--orange);
+      padding: 16px 20px;
+      background: rgba(252,135,0,0.07);
+      border-radius: 0 8px 8px 0;
+      margin-top: 8px;
+    }
+    .message-quote p {
+      font-style: italic;
+      font-size: 15px;
+      color: rgba(255,248,240,0.8);
+      margin-bottom: 8px;
+    }
+    .message-quote cite {
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--orange);
+      font-style: normal;
+    }
+
+    /* ─── 9. INVITE ─── */
+    #invite {
+      padding: 88px 24px;
+      background: var(--cream);
+    }
+    .invite-inner {
+      max-width: 1100px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 64px;
+      align-items: center;
+    }
+    .invite-img {
+      border-radius: 16px;
+      overflow: hidden;
+      aspect-ratio: 4/3;
+      background: #f0e6d8;
+    }
+    .invite-img img { width: 100%; height: 100%; object-fit: cover; }
+    .invite-copy h2 {
+      font-size: clamp(26px, 4vw, 40px);
+      font-weight: 800;
+      color: var(--dark);
+      margin-bottom: 16px;
+      line-height: 1.2;
+      letter-spacing: -0.02em;
+    }
+    .invite-copy p {
+      font-size: 16px;
+      color: var(--grey);
+      line-height: 1.75;
+      margin-bottom: 22px;
+      font-weight: 300;
+    }
+    .share-box {
+      background: #fff;
+      border: 1.5px solid rgba(35,31,32,0.1);
+      border-radius: 10px;
+      padding: 20px;
+      margin-bottom: 18px;
+    }
+    .share-box-label {
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--light-grey);
+      margin-bottom: 10px;
+      display: block;
+    }
+    .share-box p {
+      font-size: 14px;
+      color: var(--grey);
+      font-style: italic;
+      line-height: 1.65;
+      margin: 0;
+    }
+    .copy-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: var(--dark);
+      color: #fff;
+      font-family: 'Inter', system-ui, sans-serif;
+      font-size: 14px;
+      font-weight: 600;
+      padding: 12px 24px;
+      border-radius: 50px;
+      cursor: pointer;
+      border: none;
+      transition: background 0.2s, transform 0.15s;
+    }
+    .copy-btn:hover { background: #3a3438; transform: translateY(-1px); }
+
+    /* ─── 10. FAQ ─── */
+    #faq {
+      padding: 88px 24px;
+      background: #fff;
+    }
+    .faq-inner {
+      max-width: 760px;
+      margin: 0 auto;
+    }
+    .faq-header {
+      text-align: center;
+      margin-bottom: 52px;
+    }
+    .faq-header h2 {
+      font-size: clamp(28px, 5vw, 44px);
+      font-weight: 800;
+      color: var(--dark);
+      margin-bottom: 12px;
+      letter-spacing: -0.02em;
+    }
+    .faq-header p { font-size: 17px; color: var(--grey); font-weight: 300; }
+    .faq-item {
+      border-bottom: 1px solid rgba(35,31,32,0.08);
+    }
+    .faq-question {
+      width: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      padding: 22px 0;
+      background: none;
+      border: none;
+      cursor: pointer;
+      text-align: left;
+      font-family: 'Inter', system-ui, sans-serif;
+      font-size: 17px;
+      font-weight: 700;
+      color: var(--dark);
+      transition: color 0.2s;
+    }
+    .faq-question:hover { color: var(--orange); }
+    .faq-icon {
+      width: 28px;
+      height: 28px;
+      border-radius: 50%;
+      border: 1.5px solid rgba(35,31,32,0.15);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      transition: background 0.2s, border-color 0.2s, transform 0.3s;
+      font-size: 16px;
+      color: var(--light-grey);
+    }
+    .faq-item.open .faq-icon {
+      background: var(--orange);
+      border-color: var(--orange);
+      color: #fff;
+      transform: rotate(45deg);
+    }
+    .faq-answer {
+      max-height: 0;
+      overflow: hidden;
+      transition: max-height 0.35s ease, padding 0.25s ease;
+    }
+    .faq-answer-inner {
+      padding-bottom: 22px;
+      font-size: 16px;
+      color: var(--grey);
+      line-height: 1.75;
+      font-weight: 300;
+    }
+    .faq-item.open .faq-answer { max-height: 300px; }
+
+    /* ─── 11. GALLERY ─── */
+    #gallery {
+      padding: 88px 24px;
+      background: var(--cream);
+    }
+    .gallery-header {
+      text-align: center;
+      max-width: 560px;
+      margin: 0 auto 44px;
+    }
+    .gallery-header h2 {
+      font-size: clamp(26px, 4vw, 40px);
+      font-weight: 800;
+      color: var(--dark);
+      margin-bottom: 10px;
+      letter-spacing: -0.02em;
+    }
+    .gallery-header p { font-size: 16px; color: var(--grey); font-weight: 300; }
+    .gallery-grid {
+      max-width: 1100px;
+      margin: 0 auto 40px;
+      display: grid;
+      grid-template-columns: 2fr 1fr 1fr;
+      grid-template-rows: 220px 220px;
+      gap: 12px;
+    }
+    .gallery-cell {
+      border-radius: 10px;
+      overflow: hidden;
+      background: #f0e6d8;
+    }
+    .gallery-cell img { width: 100%; height: 100%; object-fit: cover; transition: transform 0.4s; }
+    .gallery-cell:hover img { transform: scale(1.04); }
+    .gallery-cell.span-rows { grid-row: 1 / 3; }
+    .gallery-cta { text-align: center; }
+
+    /* ─── 12. BOTTOM CTA ─── */
+    #bottom-cta {
+      padding: 72px 24px;
+      background: var(--dark);
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+    }
+    #bottom-cta::before {
+      content: 'EASTER';
+      position: absolute;
+      font-size: 200px;
+      font-weight: 900;
+      color: rgba(255,248,240,0.02);
+      left: 50%;
+      top: 50%;
+      transform: translate(-50%, -50%);
+      letter-spacing: 0.1em;
+      white-space: nowrap;
+      pointer-events: none;
+    }
+    .bottom-cta-inner {
+      position: relative;
+      z-index: 2;
+      max-width: 640px;
+      margin: 0 auto;
+    }
+    .bottom-cta-inner h2 {
+      font-size: clamp(30px, 5vw, 52px);
+      font-weight: 900;
+      color: #fff;
+      margin-bottom: 12px;
+      letter-spacing: -0.02em;
+      line-height: 1.1;
+    }
+    .bottom-cta-inner p {
+      font-size: 16px;
+      color: rgba(255,248,240,0.6);
+      margin-bottom: 36px;
+      font-weight: 300;
+    }
+    .bottom-cta-btns {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      justify-content: center;
+    }
+
+    /* ─── FOOTER ─── */
+    footer {
+      background: var(--footer-bg);
+      color: rgba(255,248,240,0.45);
+      text-align: center;
+      padding: 28px 24px;
+      font-size: 13px;
+    }
+    footer a { color: rgba(255,248,240,0.65); transition: color 0.2s; }
+    footer a:hover { color: var(--orange); }
+    .footer-info { margin-top: 6px; font-size: 12px; }
+
+    /* ─── RESPONSIVE ─── */
+    @media (max-width: 900px) {
+      .details-inner, .message-inner, .invite-inner { grid-template-columns: 1fr; gap: 40px; }
+      .gallery-grid {
+        grid-template-columns: 1fr 1fr;
+        grid-template-rows: auto;
+      }
+      .gallery-cell.span-rows { grid-row: auto; }
+    }
+    @media (max-width: 640px) {
+      .hero-content { padding: 64px 20px; }
+      .hero-content h1 { font-size: 52px; }
+      .form-row { grid-template-columns: 1fr; }
+      .morning-grid { grid-template-columns: 1fr 1fr; }
+      .gallery-grid { grid-template-columns: 1fr; grid-template-rows: auto; }
+      .nav-logo-sub { display: none; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- 1. ANNOUNCEMENT BAR -->
+  <div id="announce-bar">
+    <span>Easter Sunday — April 5, 2026</span> &nbsp;·&nbsp; 8:15 AM &nbsp;·&nbsp; 9:45 AM &nbsp;·&nbsp; 11:11 AM &nbsp;·&nbsp; 1224 HWY 71 W, Bastrop, TX
+  </div>
+
+  <!-- 2. NAV -->
+  <nav id="nav">
+    <div class="nav-inner">
+      <a href="#" class="nav-logo">
+        <span class="nav-logo-name">River Valley</span>
+        <span class="nav-logo-sub">Bastrop, Texas</span>
+      </a>
+      <a href="#register" class="nav-cta">Save My Seat</a>
+    </div>
+  </nav>
+
+  <!-- 3. BANNER -->
+  <div id="banner">
+    <img src="images/worship-community-collage.jpg" alt="Easter at River Valley Christian Fellowship — Bastrop, TX">
+  </div>
+
+  <!-- 4. HERO -->
+  <section id="hero">
+    <div class="hero-bg">
+      <img src="images/EasterSundayWorship.jpg" alt="Easter worship at River Valley">
+    </div>
+    <div class="hero-content">
+      <div class="hero-eyebrow">Easter Sunday — April 5, 2026</div>
+      <h1>Easter at<br>River Valley</h1>
+      <p class="hero-sub">Free family photos. Kids ministry at every service.<br>And a message about the hope that started it all.</p>
+      <p class="hero-body">Three identical services — pick the one that fits your morning. No dress code, no pressure, just a great morning for your whole family.</p>
+      <div class="hero-perks">
+        <div class="hero-perk">📷 Free Family Photos</div>
+        <div class="hero-perk">☕ Coffee &amp; Donuts</div>
+        <div class="hero-perk">🎁 Welcome Gift</div>
+        <div class="hero-perk">👶 Kids Ministry at All Services</div>
+      </div>
+      <div class="hero-btns">
+        <a href="#register" class="btn-primary">Save My Seat for Easter</a>
+        <a href="#details" class="btn-outline-white">See the Details</a>
+      </div>
+      <div class="hero-times">
+        <div class="time-badge">8:15 AM</div>
+        <div class="time-badge">9:45 AM</div>
+        <div class="time-badge">11:11 AM</div>
+      </div>
+      <p class="hero-times-note">All three services are identical — pick what works for your morning</p>
+    </div>
+  </section>
+
+  <!-- 5. WHAT TO EXPECT -->
+  <section id="expect">
+    <div class="expect-header">
+      <span class="section-label">What Easter Looks Like Here</span>
+      <h2>A Morning Your Whole Family Will Talk About on the Drive Home</h2>
+      <p>Easter Sunday at River Valley is built for families — especially families who are trying out church for the first time, or who haven't been in a while.</p>
+    </div>
+    <div class="expect-cards">
+      <div class="expect-card">
+        <div class="card-img">
+          <img src="images/kids-baptism-girl.jpg" alt="Come As You Are — casual lobby at River Valley">
+        </div>
+        <div class="card-body">
+          <span class="card-pill">No Dress Code</span>
+          <h3>Come As You Are</h3>
+          <p>Jeans. Easter outfits. Cowboy boots. Whatever makes you comfortable. There is no dress code at River Valley and nobody is keeping score. Come exactly as you are.</p>
+        </div>
+      </div>
+      <div class="expect-card">
+        <div class="card-img">
+          <img src="images/kids-ministry-dad.jpg" alt="RVC Kids Easter — kids ministry at River Valley">
+        </div>
+        <div class="card-body">
+          <span class="card-pill">Ages 6 Weeks – 6th Grade</span>
+          <h3>Your Kids Are Covered</h3>
+          <p>RV Kids runs at all three Easter services. Every volunteer is background-checked. Digital secure check-in. A police officer is dedicated to the children's building the entire morning.</p>
+        </div>
+      </div>
+      <div class="expect-card">
+        <div class="card-img">
+          <img src="images/church-collage.jpg" alt="First-time guest welcome — parking at River Valley">
+        </div>
+        <div class="card-body">
+          <span class="card-pill">First-Time Guests</span>
+          <h3>We'll Be Ready for You</h3>
+          <p>Pre-register and we'll have everything set when you arrive. Front row parking reserved for first-time guests. Golf carts to the door. A team member walks you to kids check-in.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. DETAILS + MORNING FEATURES -->
+  <section id="details">
+    <div class="details-inner">
+      <div class="details-left">
+        <span class="section-label">The Details</span>
+        <h2>Everything You Need to Know Before Sunday</h2>
+        <div class="detail-row"><span class="detail-label">Date</span><span class="detail-value">Easter Sunday — April 5, 2026</span></div>
+        <div class="detail-row"><span class="detail-label">Service Times</span><span class="detail-value">8:15 AM &nbsp;·&nbsp; 9:45 AM &nbsp;·&nbsp; 11:11 AM</span></div>
+        <div class="detail-row"><span class="detail-label">Location</span><span class="detail-value">1224 HWY 71 W, Bastrop, TX 78602</span></div>
+        <div class="detail-row"><span class="detail-label">Parking</span><span class="detail-value">Free · Front row for first-time guests · Golf carts available</span></div>
+        <div class="detail-row"><span class="detail-label">Service Length</span><span class="detail-value">About 60 minutes</span></div>
+        <div class="detail-row"><span class="detail-label">Kids Ministry</span><span class="detail-value">All three services — ages 6 weeks through 6th grade</span></div>
+        <div class="detail-row"><span class="detail-label">Dress Code</span><span class="detail-value">None — come as you are</span></div>
+        <div class="detail-row"><span class="detail-label">Cost</span><span class="detail-value">Free</span></div>
+        <a href="https://maps.app.goo.gl/6ZxXmGirXxpnAaiEA" target="_blank" rel="noopener" class="directions-link">Get Directions →</a>
+      </div>
+      <div class="details-right">
+        <span class="section-label">What's Happening That Morning</span>
+        <div class="morning-grid">
+          <div class="morning-card">
+            <div class="morning-card-img"><img src="images/EasterSundayBaptism.jpg" alt="Free family photos at Easter"></div>
+            <div class="morning-card-body"><h4>Free Family Photos</h4><p>Professional photos, no sign-up, no charge</p></div>
+          </div>
+          <div class="morning-card">
+            <div class="morning-card-img"><img src="images/kids-ministry-dad.jpg" alt="RVC Kids Ministry at Easter"></div>
+            <div class="morning-card-body"><h4>Kids Ministry</h4><p>Easter programming for 6 weeks – 6th grade</p></div>
+          </div>
+          <div class="morning-card">
+            <div class="morning-card-img"><img src="images/EasterSundayService.jpg" alt="Pastor Cody Whitfill — Easter message"></div>
+            <div class="morning-card-body"><h4>The Message</h4><p>Easter message from Pastor Cody Whitfill</p></div>
+          </div>
+          <div class="morning-card">
+            <div class="morning-card-img"><img src="images/donut-fellowship.jpg" alt="Coffee and community at River Valley"></div>
+            <div class="morning-card-body"><h4>Coffee &amp; Community</h4><p>Grab a coffee and make yourself at home</p></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 7. REGISTRATION FORM -->
+  <section id="register">
+    <div class="register-inner">
+      <h2>Save Your Seat</h2>
+      <p>Pre-register and we'll have everything ready when you get here. Takes two minutes.</p>
+      <div class="form-card">
+        <h3>Easter 2026 Pre-Registration</h3>
+        <p>We'll have your name at the door and a gift waiting for you.</p>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="fname">First Name</label>
+            <input type="text" id="fname" placeholder="Your first name">
+          </div>
+          <div class="form-group">
+            <label for="lname">Last Name</label>
+            <input type="text" id="lname" placeholder="Your last name">
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="email">Email Address</label>
+          <input type="email" id="email" placeholder="your@email.com">
+        </div>
+        <div class="form-group">
+          <label for="phone">Phone Number</label>
+          <input type="tel" id="phone" placeholder="(512) 000-0000">
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="service">Preferred Service</label>
+            <select id="service">
+              <option value="">Select a time</option>
+              <option>8:15 AM</option>
+              <option>9:45 AM</option>
+              <option>11:11 AM</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="kids">Kids Attending?</label>
+            <select id="kids">
+              <option value="">Select</option>
+              <option>No kids</option>
+              <option>1 child</option>
+              <option>2 children</option>
+              <option>3+ children</option>
+            </select>
+          </div>
+        </div>
+        <button class="form-submit" onclick="handleFormSubmit(event)">Reserve My Spot for Easter →</button>
+      </div>
+      <p class="form-note">Questions? Visit <a href="https://myrivervalley.church" target="_blank" style="color:rgba(255,255,255,0.9);font-weight:600;">myrivervalley.church</a></p>
+    </div>
+  </section>
+
+  <!-- 8. MESSAGE SECTION -->
+  <section id="message">
+    <div class="message-inner">
+      <div class="message-video">
+        <img src="images/EasterSundayService.jpg" alt="Pastor Cody Whitfill — Easter message at River Valley">
+        <div class="video-play-btn" onclick="alert('Replace this with your video embed URL in GHL.')">
+          <div class="play-icon">
+            <svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+          </div>
+        </div>
+      </div>
+      <div class="message-copy">
+        <span class="section-label">The Reason for the Morning</span>
+        <h2>This Sunday Is About More Than Photos and Decorations</h2>
+        <p>Easter is the most important Sunday of the year. Not because of the decorations or even the family photos — although those are great. Because of what happened. <strong style="color:#fff;">Jesus died. He was buried. Three days later he was alive.</strong> That is not a metaphor. It is the claim that changes everything — about who God is, what happens when we die, and how to live between now and then.</p>
+        <p>Pastor Cody won't give you a complicated theological lecture. He'll tell you the story, explain why it matters, and let you decide what to do with it.</p>
+        <div class="message-quote">
+          <p>"The same power that raised Jesus from the dead is the same power that changes people right here in Bastrop. That's worth a Sunday morning."</p>
+          <cite>— Pastor Cody Whitfill</cite>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 9. INVITE SECTION -->
+  <section id="invite">
+    <div class="invite-inner">
+      <div class="invite-img">
+        <img src="images/EasterSundayWorship.jpg" alt="You're Invited — Easter at River Valley">
+      </div>
+      <div class="invite-copy">
+        <span class="section-label">Bring Someone With You</span>
+        <h2>Easter Is Better With Your People</h2>
+        <p>Easter Sunday at River Valley is one of the easiest invitations you'll ever make. No commitment. No pressure. One great morning with great music, free family photos, and a message worth showing up for.</p>
+        <p>If you know someone who's been looking for a reason to check out a church — or who just moved to Bastrop and hasn't found their community yet — this is it.</p>
+        <div class="share-box">
+          <span class="share-box-label">Copy &amp; share with a friend</span>
+          <p id="share-text">"Our family loves River Valley. Easter Sunday is a great first visit — three services, free family photos, kids ministry at every service, and the kind of people who make you feel at home. Come with us on April 5." Save a seat: easter.myrivervalley.church</p>
+        </div>
+        <button class="copy-btn" onclick="copyShareText()">
+          <span id="copy-icon">📋</span>
+          <span id="copy-label">Copy Invite</span>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- 10. FAQ -->
+  <section id="faq">
+    <div class="faq-inner">
+      <div class="faq-header">
+        <span class="section-label">Got Questions?</span>
+        <h2>Questions? We've Got You.</h2>
+        <p>Everything you need to know to make Sunday morning easy.</p>
+      </div>
+      <div class="faq-item">
+        <button class="faq-question" onclick="toggleFaq(this)">
+          What should I wear?
+          <span class="faq-icon">+</span>
+        </button>
+        <div class="faq-answer"><div class="faq-answer-inner">Whatever you want. You'll see everything from jeans and t-shirts to Easter dresses and boots. There is no dress code and nobody is judging your outfit. Come comfortable.</div></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-question" onclick="toggleFaq(this)">
+          Which service should I attend?
+          <span class="faq-icon">+</span>
+        </button>
+        <div class="faq-answer"><div class="faq-answer-inner">All three are identical — same message, same music, same experience. Pick whatever fits your morning. The 9:45 AM service tends to be the most attended. If you want a quieter morning, 8:15 AM is your pick.</div></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-question" onclick="toggleFaq(this)">
+          What about my kids?
+          <span class="faq-icon">+</span>
+        </button>
+        <div class="faq-answer"><div class="faq-answer-inner">RV Kids is open at all three services for ages 6 weeks through 6th grade. They'll have their own Easter experience while you're in the main service. Every volunteer is background-checked and we have a police officer dedicated to the kids building.</div></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-question" onclick="toggleFaq(this)">
+          How do the free family photos work?
+          <span class="faq-icon">+</span>
+        </button>
+        <div class="faq-answer"><div class="faq-answer-inner">We'll have professional photographers set up in the lobby. No sign-up required, no cost. Just walk up, snap a photo with your family, and we'll send you a link to download the high-res image later that week.</div></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-question" onclick="toggleFaq(this)">
+          Will I be singled out as a guest?
+          <span class="faq-icon">+</span>
+        </button>
+        <div class="faq-answer"><div class="faq-answer-inner">Never. We won't make you stand up, wear a badge, or do anything weird. You can engage as much or as little as you want. We do have a gift for you at the Welcome Desk if you want to drop by and say hi.</div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 11. GALLERY -->
+  <section id="gallery">
+    <div class="gallery-header">
+      <span class="section-label">Past Easters at River Valley</span>
+      <h2>This Is What Sunday Morning Looks Like Here</h2>
+      <p>Real people. Real moments. No performance required.</p>
+    </div>
+    <div class="gallery-grid">
+      <div class="gallery-cell span-rows">
+        <img src="images/EasterSundayBaptism.jpg" alt="Easter at River Valley — baptism moment">
+      </div>
+      <div class="gallery-cell">
+        <img src="images/kids-baptism-girl.jpg" alt="Family moment at Easter — River Valley">
+      </div>
+      <div class="gallery-cell">
+        <img src="images/worship-community-collage.jpg" alt="Easter at River Valley">
+      </div>
+      <div class="gallery-cell">
+        <img src="images/EasterSundayWorship.jpg" alt="Worship at Easter — River Valley">
+      </div>
+      <div class="gallery-cell">
+        <img src="images/donut-fellowship.jpg" alt="Welcome team and lobby at River Valley">
+      </div>
+    </div>
+    <div class="gallery-cta">
+      <a href="#register" class="btn-primary">Save My Seat for Easter →</a>
+    </div>
+  </section>
+
+  <!-- 12. BOTTOM CTA + FOOTER -->
+  <section id="bottom-cta">
+    <div class="bottom-cta-inner">
+      <h2>April 5 · Three Services · Bastrop, TX</h2>
+      <p>8:15 AM &nbsp;·&nbsp; 9:45 AM &nbsp;·&nbsp; 11:11 AM<br>Free family photos. Kids ministry. No dress code.</p>
+      <div class="bottom-cta-btns">
+        <a href="#register" class="btn-primary">Save My Seat →</a>
+        <a href="https://maps.app.goo.gl/6ZxXmGirXxpnAaiEA" target="_blank" rel="noopener" class="btn-outline-white">📍 Get Directions</a>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div>
+      <a href="https://myrivervalley.church" target="_blank">River Valley Christian Fellowship</a>
+      &nbsp;·&nbsp; 1224 HWY 71 W, Bastrop, TX 78602
+    </div>
+    <div class="footer-info">
+      Easter Sunday — April 5, 2026 &nbsp;·&nbsp; 8:15 · 9:45 · 11:11 AM
+      &nbsp;·&nbsp; <a href="tel:+15123082570">(512) 308-2570</a>
+    </div>
+  </footer>
+
+  <script>
+    // FAQ accordion
+    function toggleFaq(btn) {
+      var item = btn.closest('.faq-item');
+      var isOpen = item.classList.contains('open');
+      document.querySelectorAll('.faq-item.open').forEach(function(el) { el.classList.remove('open'); });
+      if (!isOpen) item.classList.add('open');
+    }
+
+    // One-click copy invite text
+    function copyShareText() {
+      var text = document.getElementById('share-text').innerText;
+      navigator.clipboard.writeText(text).then(function() {
+        document.getElementById('copy-icon').innerText = '✅';
+        document.getElementById('copy-label').innerText = 'Copied!';
+        setTimeout(function() {
+          document.getElementById('copy-icon').innerText = '📋';
+          document.getElementById('copy-label').innerText = 'Copy Invite';
+        }, 2500);
+      }).catch(function() {
+        var el = document.createElement('textarea');
+        el.value = text;
+        document.body.appendChild(el);
+        el.select();
+        document.execCommand('copy');
+        document.body.removeChild(el);
+        document.getElementById('copy-icon').innerText = '✅';
+        document.getElementById('copy-label').innerText = 'Copied!';
+        setTimeout(function() {
+          document.getElementById('copy-icon').innerText = '📋';
+          document.getElementById('copy-label').innerText = 'Copy Invite';
+        }, 2500);
+      });
+    }
+
+    // Form submit demo
+    function handleFormSubmit(e) {
+      e.preventDefault();
+      var btn = e.target;
+      btn.textContent = "You're Registered! See You April 5 🎉";
+      btn.style.background = '#22B573';
+      btn.disabled = true;
+    }
+  </script>
+
+</body>
+</html>
